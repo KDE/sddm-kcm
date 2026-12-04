@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
 "PO-Revision-Date: 2024-12-04 09:59+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -76,12 +76,20 @@ msgid "Behavior"
 msgstr "Comportamento"
 
 #: src/ui/Advanced.qml:23
+#, fuzzy, kde-format
+#| msgctxt "option:check"
+#| msgid "Automatically log in:"
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "Acceder automaticamente:"
+
+#: src/ui/Advanced.qml:25
 #, kde-format
 msgctxt "option:check"
 msgid "Automatically log in:"
 msgstr "Acceder automaticamente:"
 
-#: src/ui/Advanced.qml:28
+#: src/ui/Advanced.qml:31
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the user to log in "
@@ -89,7 +97,7 @@ msgctxt ""
 msgid "as user:"
 msgstr "como persoa usuaria:"
 
-#: src/ui/Advanced.qml:100
+#: src/ui/Advanced.qml:107
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the session that is started "
@@ -97,7 +105,7 @@ msgctxt ""
 msgid "with session"
 msgstr "con sesión"
 
-#: src/ui/Advanced.qml:131
+#: src/ui/Advanced.qml:139
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -111,36 +119,50 @@ msgstr ""
 "evitalo, cambie a carteira para que o contrasinal estea baleiro. Teña en "
 "conta que isto non é seguro e só debería facerse nun contorno de confianza."
 
-#: src/ui/Advanced.qml:136
+#: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
 msgstr "Abrir a configuración da carteira de KDE"
 
-#: src/ui/Advanced.qml:142
+#: src/ui/Advanced.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
 msgstr "Acceder de novo inmediatamente tras saír."
 
-#: src/ui/Advanced.qml:155
+#: src/ui/Advanced.qml:166
+#, fuzzy, kde-format
+#| msgid "User"
+msgctxt "@title"
+msgid "User UIDs"
+msgstr "Usuario"
+
+#: src/ui/Advanced.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Minimum user UID:"
 msgstr "UID mínimo de persoa usuaria:"
 
-#: src/ui/Advanced.qml:167
+#: src/ui/Advanced.qml:182
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum user UID:"
 msgstr "UID máximo de persoa usuaria:"
 
-#: src/ui/Advanced.qml:182
+#: src/ui/Advanced.qml:198
+#, fuzzy, kde-format
+#| msgid "Commands"
+msgctxt "@title"
+msgid "Commands"
+msgstr "Ordes"
+
+#: src/ui/Advanced.qml:200
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Halt Command:"
 msgstr "Orde de apagar:"
 
-#: src/ui/Advanced.qml:215
+#: src/ui/Advanced.qml:232
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Reboot Command:"
@@ -418,12 +440,6 @@ msgstr "Deseleccionar a imaxe"
 
 #~ msgid "Relogin after quit"
 #~ msgstr "Acceder de novo ao saír"
-
-#~ msgid "User"
-#~ msgstr "Usuario"
-
-#~ msgid "Commands"
-#~ msgstr "Ordes"
 
 #~ msgid "Customize theme"
 #~ msgstr "Personalizar o tema"

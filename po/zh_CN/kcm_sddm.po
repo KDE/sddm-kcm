@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -72,12 +72,20 @@ msgid "Behavior"
 msgstr "行为设置"
 
 #: src/ui/Advanced.qml:23
+#, fuzzy, kde-format
+#| msgctxt "option:check"
+#| msgid "Automatically log in:"
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "自动登录："
+
+#: src/ui/Advanced.qml:25
 #, kde-format
 msgctxt "option:check"
 msgid "Automatically log in:"
 msgstr "自动登录："
 
-#: src/ui/Advanced.qml:28
+#: src/ui/Advanced.qml:31
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the user to log in "
@@ -85,7 +93,7 @@ msgctxt ""
 msgid "as user:"
 msgstr "作为用户："
 
-#: src/ui/Advanced.qml:100
+#: src/ui/Advanced.qml:107
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the session that is started "
@@ -93,7 +101,7 @@ msgctxt ""
 msgid "with session"
 msgstr "使用会话"
 
-#: src/ui/Advanced.qml:131
+#: src/ui/Advanced.qml:139
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -106,36 +114,50 @@ msgstr ""
 "要想避免这种情况，可将密码库的密码设为空白。请注意：空白密码是不安全的，请只"
 "在可以信任的环境中如此设置。"
 
-#: src/ui/Advanced.qml:136
+#: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
 msgstr "打开 KDE 密码库设置"
 
-#: src/ui/Advanced.qml:142
+#: src/ui/Advanced.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
 msgstr "注销后立即重新登录"
 
-#: src/ui/Advanced.qml:155
+#: src/ui/Advanced.qml:166
+#, kde-format
+msgctxt "@title"
+msgid "User UIDs"
+msgstr ""
+
+#: src/ui/Advanced.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Minimum user UID:"
 msgstr "最小用户 UID："
 
-#: src/ui/Advanced.qml:167
+#: src/ui/Advanced.qml:182
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum user UID:"
 msgstr "最大用户 UID："
 
-#: src/ui/Advanced.qml:182
+#: src/ui/Advanced.qml:198
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Halt Command:"
+msgctxt "@title"
+msgid "Commands"
+msgstr "关机命令："
+
+#: src/ui/Advanced.qml:200
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Halt Command:"
 msgstr "关机命令："
 
-#: src/ui/Advanced.qml:215
+#: src/ui/Advanced.qml:232
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Reboot Command:"

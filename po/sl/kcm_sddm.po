@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
 "PO-Revision-Date: 2026-02-06 07:20+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -77,12 +77,20 @@ msgid "Behavior"
 msgstr "Obnašanje"
 
 #: src/ui/Advanced.qml:23
+#, fuzzy, kde-format
+#| msgctxt "option:check"
+#| msgid "Automatically log in:"
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "Avtomatska prijava:"
+
+#: src/ui/Advanced.qml:25
 #, kde-format
 msgctxt "option:check"
 msgid "Automatically log in:"
 msgstr "Avtomatska prijava:"
 
-#: src/ui/Advanced.qml:28
+#: src/ui/Advanced.qml:31
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the user to log in "
@@ -90,7 +98,7 @@ msgctxt ""
 msgid "as user:"
 msgstr "kot uporabnik:"
 
-#: src/ui/Advanced.qml:100
+#: src/ui/Advanced.qml:107
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the session that is started "
@@ -98,7 +106,7 @@ msgctxt ""
 msgid "with session"
 msgstr "s sejo"
 
-#: src/ui/Advanced.qml:131
+#: src/ui/Advanced.qml:139
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -113,36 +121,50 @@ msgstr ""
 "geslo. Upoštevajte, da to ni varno in se to sme izvajati le v zaupanja "
 "vrednem okolju."
 
-#: src/ui/Advanced.qml:136
+#: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
 msgstr "Odpri nastavitve listnice KDE Wallet"
 
-#: src/ui/Advanced.qml:142
+#: src/ui/Advanced.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
 msgstr "Prijavi se takoj po odjavi"
 
-#: src/ui/Advanced.qml:155
+#: src/ui/Advanced.qml:166
+#, fuzzy, kde-format
+#| msgid "User"
+msgctxt "@title"
+msgid "User UIDs"
+msgstr "Uporabnik"
+
+#: src/ui/Advanced.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Minimum user UID:"
 msgstr "Najmanjši UID uporabnika:"
 
-#: src/ui/Advanced.qml:167
+#: src/ui/Advanced.qml:182
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum user UID:"
 msgstr "Največji UID uporabnika:"
 
-#: src/ui/Advanced.qml:182
+#: src/ui/Advanced.qml:198
+#, fuzzy, kde-format
+#| msgid "Commands"
+msgctxt "@title"
+msgid "Commands"
+msgstr "Ukazi"
+
+#: src/ui/Advanced.qml:200
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Halt Command:"
 msgstr "Ukaz za zaustavitev:"
 
-#: src/ui/Advanced.qml:215
+#: src/ui/Advanced.qml:232
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Reboot Command:"
@@ -417,12 +439,6 @@ msgstr "Počisti sliko"
 
 #~ msgid "Relogin after quit"
 #~ msgstr "Ponovna prijava po končanju"
-
-#~ msgid "User"
-#~ msgstr "Uporabnik"
-
-#~ msgid "Commands"
-#~ msgstr "Ukazi"
 
 #~ msgid "Customize theme"
 #~ msgstr "Prilagodi temo"

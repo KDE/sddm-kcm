@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_sddm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
 "PO-Revision-Date: 2026-02-06 10:40+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -75,12 +75,20 @@ msgid "Behavior"
 msgstr "התנהגות"
 
 #: src/ui/Advanced.qml:23
+#, fuzzy, kde-format
+#| msgctxt "option:check"
+#| msgid "Automatically log in:"
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "כניסה אוטומטית:"
+
+#: src/ui/Advanced.qml:25
 #, kde-format
 msgctxt "option:check"
 msgid "Automatically log in:"
 msgstr "כניסה אוטומטית:"
 
-#: src/ui/Advanced.qml:28
+#: src/ui/Advanced.qml:31
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the user to log in "
@@ -88,7 +96,7 @@ msgctxt ""
 msgid "as user:"
 msgstr "כמשתמש:"
 
-#: src/ui/Advanced.qml:100
+#: src/ui/Advanced.qml:107
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the session that is started "
@@ -96,7 +104,7 @@ msgctxt ""
 msgid "with session"
 msgstr "עם הפעלה"
 
-#: src/ui/Advanced.qml:131
+#: src/ui/Advanced.qml:139
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -110,36 +118,50 @@ msgstr ""
 "תהיה סיסמה ריקה. ראוי לשים לב שאבטחת הארנק תיפגע ושמומלץ לבצע את זה בסביבות "
 "מהימנות בלבד."
 
-#: src/ui/Advanced.qml:136
+#: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
 msgstr "פתיחת הגדרות הארנקים של KDE"
 
-#: src/ui/Advanced.qml:142
+#: src/ui/Advanced.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
 msgstr "להיכנס שוב אוטומטית מיידית לאחר היציאה מהמערכת"
 
-#: src/ui/Advanced.qml:155
+#: src/ui/Advanced.qml:166
+#, fuzzy, kde-format
+#| msgid "User"
+msgctxt "@title"
+msgid "User UIDs"
+msgstr "משתמש"
+
+#: src/ui/Advanced.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Minimum user UID:"
 msgstr "מזהה משתמש מזערי:"
 
-#: src/ui/Advanced.qml:167
+#: src/ui/Advanced.qml:182
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum user UID:"
 msgstr "מזהה משתמש מרבי:"
 
-#: src/ui/Advanced.qml:182
+#: src/ui/Advanced.qml:198
+#, fuzzy, kde-format
+#| msgid "Commands"
+msgctxt "@title"
+msgid "Commands"
+msgstr "פקודות"
+
+#: src/ui/Advanced.qml:200
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Halt Command:"
 msgstr "פקודת עצירה:"
 
-#: src/ui/Advanced.qml:215
+#: src/ui/Advanced.qml:232
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Reboot Command:"
@@ -388,12 +410,6 @@ msgstr "פינוי תמונה תמונה"
 
 #~ msgid "Relogin after quit"
 #~ msgstr "התחבר מחדש לאחר יציאה"
-
-#~ msgid "User"
-#~ msgstr "משתמש"
-
-#~ msgid "Commands"
-#~ msgstr "פקודות"
 
 #~ msgid "Customize theme"
 #~ msgstr "התאמה אישית של הערכת נושא"

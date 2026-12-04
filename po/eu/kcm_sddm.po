@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
 "PO-Revision-Date: 2026-02-10 20:41+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -78,12 +78,20 @@ msgid "Behavior"
 msgstr "Jokabidea"
 
 #: src/ui/Advanced.qml:23
+#, fuzzy, kde-format
+#| msgctxt "option:check"
+#| msgid "Automatically log in:"
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "Saio-haste automatikoa:"
+
+#: src/ui/Advanced.qml:25
 #, kde-format
 msgctxt "option:check"
 msgid "Automatically log in:"
 msgstr "Saio-haste automatikoa:"
 
-#: src/ui/Advanced.qml:28
+#: src/ui/Advanced.qml:31
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the user to log in "
@@ -91,7 +99,7 @@ msgctxt ""
 msgid "as user:"
 msgstr "erabiltzaile hau gisa:"
 
-#: src/ui/Advanced.qml:100
+#: src/ui/Advanced.qml:107
 #, kde-format
 msgctxt ""
 "@label:listbox, the following combobox selects the session that is started "
@@ -99,7 +107,7 @@ msgctxt ""
 msgid "with session"
 msgstr "saio honekin,"
 
-#: src/ui/Advanced.qml:131
+#: src/ui/Advanced.qml:139
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -114,36 +122,50 @@ msgstr ""
 "pasahitza hutsik izan dezan. Kontuan izan hau ez dela segurua eta konfiantza "
 "duen ingurune batean baino ez litzateke egin behar."
 
-#: src/ui/Advanced.qml:136
+#: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
 msgstr "Ireki KDE Zorroaren ezarpenak"
 
-#: src/ui/Advanced.qml:142
+#: src/ui/Advanced.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
 msgstr "Saio-hasi saioa itxi eta berehala"
 
-#: src/ui/Advanced.qml:155
+#: src/ui/Advanced.qml:166
+#, fuzzy, kde-format
+#| msgid "User"
+msgctxt "@title"
+msgid "User UIDs"
+msgstr "Erabiltzailea"
+
+#: src/ui/Advanced.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Minimum user UID:"
 msgstr "Erabiltzaile UID minimoa:"
 
-#: src/ui/Advanced.qml:167
+#: src/ui/Advanced.qml:182
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum user UID:"
 msgstr "Erabiltzaile UID maximoa:"
 
-#: src/ui/Advanced.qml:182
+#: src/ui/Advanced.qml:198
+#, fuzzy, kde-format
+#| msgid "Commands"
+msgctxt "@title"
+msgid "Commands"
+msgstr "Komandoak"
+
+#: src/ui/Advanced.qml:200
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Halt Command:"
 msgstr "Gelditzeko komandoa:"
 
-#: src/ui/Advanced.qml:215
+#: src/ui/Advanced.qml:232
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Reboot Command:"
@@ -418,12 +440,6 @@ msgstr "Garbitu irudia"
 
 #~ msgid "Relogin after quit"
 #~ msgstr "Berriz saioa-hasi irten ondoren"
-
-#~ msgid "User"
-#~ msgstr "Erabiltzailea"
-
-#~ msgid "Commands"
-#~ msgstr "Komandoak"
 
 #~ msgid "Customize theme"
 #~ msgstr "Gaia egokitu"

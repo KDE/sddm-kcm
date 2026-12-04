@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-06-07 00:47+0000\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
 "PO-Revision-Date: 2024-12-15 19:31+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -76,11 +76,18 @@ msgstr ""
 #: src/ui/Advanced.qml:23
 #, fuzzy, kde-format
 #| msgid "Automatically log in:"
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "स्वतः ही प्रवेश करें :"
+
+#: src/ui/Advanced.qml:25
+#, fuzzy, kde-format
+#| msgid "Automatically log in:"
 msgctxt "option:check"
 msgid "Automatically log in:"
 msgstr "स्वतः ही प्रवेश करें :"
 
-#: src/ui/Advanced.qml:28
+#: src/ui/Advanced.qml:31
 #, fuzzy, kde-format
 #| msgid "as user:"
 msgctxt ""
@@ -89,7 +96,7 @@ msgctxt ""
 msgid "as user:"
 msgstr "उपयोक्ता के रूप में:"
 
-#: src/ui/Advanced.qml:100
+#: src/ui/Advanced.qml:107
 #, fuzzy, kde-format
 #| msgid "with session:"
 msgctxt ""
@@ -98,7 +105,7 @@ msgctxt ""
 msgid "with session"
 msgstr "सत्र के साथ :"
 
-#: src/ui/Advanced.qml:131
+#: src/ui/Advanced.qml:139
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -108,39 +115,52 @@ msgid ""
 "and should only be done in a trusted environment."
 msgstr ""
 
-#: src/ui/Advanced.qml:136
+#: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
 msgstr ""
 
-#: src/ui/Advanced.qml:142
+#: src/ui/Advanced.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
 msgstr ""
 
-#: src/ui/Advanced.qml:155
+#: src/ui/Advanced.qml:166
+#, kde-format
+msgctxt "@title"
+msgid "User UIDs"
+msgstr ""
+
+#: src/ui/Advanced.qml:168
 #, fuzzy, kde-format
 #| msgid "Minimum user UID:"
 msgctxt "@label:spinbox"
 msgid "Minimum user UID:"
 msgstr "न्यूनतम उपयोक्ता यूआइडी :"
 
-#: src/ui/Advanced.qml:167
+#: src/ui/Advanced.qml:182
 #, fuzzy, kde-format
 #| msgid "Maximum user UID:"
 msgctxt "@label:spinbox"
 msgid "Maximum user UID:"
 msgstr "अधिकतम उपयोक्ता यूआइडी :"
 
-#: src/ui/Advanced.qml:182
+#: src/ui/Advanced.qml:198
+#, fuzzy, kde-format
+#| msgid "Halt command:"
+msgctxt "@title"
+msgid "Commands"
+msgstr "आदेश रोकें :"
+
+#: src/ui/Advanced.qml:200
 #, fuzzy, kde-format
 #| msgid "Halt command:"
 msgctxt "@label:textbox"
 msgid "Halt Command:"
 msgstr "आदेश रोकें :"
 
-#: src/ui/Advanced.qml:215
+#: src/ui/Advanced.qml:232
 #, fuzzy, kde-format
 #| msgid "Reboot command:"
 msgctxt "@label:textbox"
