@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-11-23 17:59+0300\n"
+"PO-Revision-Date: 2026-12-04 17:38+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -73,12 +73,10 @@ msgid "Behavior"
 msgstr "Davranış"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Kendiliğinden oturum aç:"
+msgstr "Kendiliğinden Oturum Aç"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -132,7 +130,7 @@ msgstr "Oturumu kapattıktan hemen sonra yeniden oturum aç"
 #, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr ""
+msgstr "Kullanıcı UID’leri"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -147,12 +145,10 @@ msgid "Maximum user UID:"
 msgstr "En büyük kullanıcı UID’si:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Halt Command:"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
-msgstr "Dur komutu:"
+msgstr "Komutlar"
 
 #: src/ui/Advanced.qml:200
 #, kde-format

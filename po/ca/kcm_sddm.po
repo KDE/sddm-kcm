@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-06 08:44+0100\n"
+"PO-Revision-Date: 2026-12-04 09:41+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -79,12 +79,10 @@ msgid "Behavior"
 msgstr "Comportament"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Inicia la sessió automàticament:"
+msgstr "Inici de sessió automàtic"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -138,7 +136,7 @@ msgstr "Torna a connectar immediatament després de desconnectar"
 #, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr ""
+msgstr "UID dels usuaris"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -153,12 +151,10 @@ msgid "Maximum user UID:"
 msgstr "UID màxim d'usuari:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Halt Command:"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
-msgstr "Ordre d'aturada:"
+msgstr "Ordres"
 
 #: src/ui/Advanced.qml:200
 #, kde-format

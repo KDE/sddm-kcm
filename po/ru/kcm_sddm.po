@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-10 19:50+0300\n"
+"PO-Revision-Date: 2026-12-04 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -79,12 +79,10 @@ msgid "Behavior"
 msgstr "Поведение"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Автоматически входить в систему:"
+msgstr "Автоматический вход"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -137,11 +135,10 @@ msgstr "Автоматически входить в систему сразу �
 
 # BUGME: this needs clarification, even for the user, not just for translators. It is the range of UIDs of users that will be able to log in? --aspotashev
 #: src/ui/Advanced.qml:166
-#, fuzzy, kde-format
-#| msgid "User"
+#, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr "Пользователи"
+msgstr "UID пользователей"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -156,8 +153,7 @@ msgid "Maximum user UID:"
 msgstr "Максимальный UID:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgid "Commands"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
 msgstr "Команды"

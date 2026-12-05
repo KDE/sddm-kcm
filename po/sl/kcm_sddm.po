@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-06 07:20+0100\n"
+"PO-Revision-Date: 2026-12-04 09:43+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
 msgid "Invalid theme package"
@@ -77,12 +77,10 @@ msgid "Behavior"
 msgstr "Obnašanje"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Avtomatska prijava:"
+msgstr "Avtomatska prijava"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -133,11 +131,10 @@ msgid "Log in again immediately after logging off"
 msgstr "Prijavi se takoj po odjavi"
 
 #: src/ui/Advanced.qml:166
-#, fuzzy, kde-format
-#| msgid "User"
+#, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr "Uporabnik"
+msgstr "Določilniki uporabnika"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -152,8 +149,7 @@ msgid "Maximum user UID:"
 msgstr "Največji UID uporabnika:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgid "Commands"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
 msgstr "Ukazi"

@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-06 08:21-0300\n"
+"PO-Revision-Date: 2026-12-04 09:22-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
 msgid "Invalid theme package"
@@ -79,12 +79,10 @@ msgid "Behavior"
 msgstr "Comportamento"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Autenticar automaticamente:"
+msgstr "Login automático"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -138,7 +136,7 @@ msgstr "Autenticar novamente logo após encerrar a sessão"
 #, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr ""
+msgstr "UIDs do usuário"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -153,12 +151,10 @@ msgid "Maximum user UID:"
 msgstr "UID máximo do usuário:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Halt Command:"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
-msgstr "Comando para desligar:"
+msgstr "Comandos"
 
 #: src/ui/Advanced.qml:200
 #, kde-format
