@@ -1,0 +1,316 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the sddm-kcm package.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: sddm-kcm\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-03 18:22+0000\n"
+"PO-Revision-Date: 2026-12-06 20:42+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek (New Latin)\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
+msgid "Invalid theme package"
+msgstr "Yaroqsiz mavzu paketi"
+
+#: sddmauthhelper.cpp:424
+msgid "Could not open file"
+msgstr "Faylni oçib bölmadi"
+
+#: sddmauthhelper.cpp:453
+msgid "Could not decompress archive"
+msgstr "Arxivni oçib (dekompressiya qilib) bölmadi"
+
+#: sddmthemeinstaller.cpp:30
+#, kde-format
+msgid "SDDM theme installer"
+msgstr "SDDM mavzu örnatuvçisi"
+
+#: sddmthemeinstaller.cpp:37
+#, kde-format
+msgid "Install a theme."
+msgstr "Mavzuni örnatiş."
+
+#: sddmthemeinstaller.cpp:38
+#, kde-format
+msgid "Uninstall a theme."
+msgstr "Mavzuni olib taşlaş."
+
+#: sddmthemeinstaller.cpp:40
+#, kde-format
+msgid "The theme to install, must be an existing archive file."
+msgstr "Örnatiladigan mavzu mavjud arxiv fayli bölişi kerak."
+
+#: sddmthemeinstaller.cpp:75
+#, kde-format
+msgid "Unable to install theme"
+msgstr "Mavzuni örnatib bölmadi"
+
+#: src/sddmkcm.cpp:169 src/sddmkcm.cpp:308
+msgid ""
+"Cannot proceed, user 'sddm' does not exist. Please check your SDDM install."
+msgstr ""
+"Davom etib bölmaydi, 'sddm' foydalanuvçisi mavjud emas. Iltimos, SDDM "
+"örnatilişini tekşiring."
+
+#: src/sessionmodel.cpp:87
+#, kde-format
+msgctxt "%1 is the name of a session"
+msgid "%1 (Wayland)"
+msgstr "%1 (Wayland)"
+
+#: src/ui/Advanced.qml:17
+#, kde-format
+msgctxt "@title"
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#: src/ui/Advanced.qml:23
+#, kde-format
+msgctxt "@title"
+msgid "Automatic Login"
+msgstr "Avtomatik kiriş"
+
+#: src/ui/Advanced.qml:25
+#, kde-format
+msgctxt "option:check"
+msgid "Automatically log in:"
+msgstr "Avtomatik kiriş:"
+
+#: src/ui/Advanced.qml:31
+#, kde-format
+msgctxt ""
+"@label:listbox, the following combobox selects the user to log in "
+"automatically"
+msgid "as user:"
+msgstr "foydalanuvçi sifatida:"
+
+#: src/ui/Advanced.qml:107
+#, kde-format
+msgctxt ""
+"@label:listbox, the following combobox selects the session that is started "
+"automatically"
+msgid "with session"
+msgstr "seans bilan"
+
+#: src/ui/Advanced.qml:139
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Auto-login does not support unlocking your KDE Wallet automatically, so it "
+"will ask you to unlock it every time you log in.<nl/><nl/>To avoid this, you "
+"can change the wallet to have a blank password. Note that this is insecure "
+"and should only be done in a trusted environment."
+msgstr ""
+"Avtomatik kiriş KDE Hamyoningizni avtomatik qulfdan çiqarişni qöllab-"
+"quvvatlamaydi, şuning uçun har safar tizimga kirganingizda uni qulfdan "
+"çiqarişni söraydi.<nl/><nl/>Bundan qoçiş uçun hamyon parolini böş qilib "
+"özgartirişingiz mumkin. Şuni unutmangki, bu xavfsiz emas va faqat işonçli "
+"muhitda qilinişi kerak."
+
+#: src/ui/Advanced.qml:144
+#, kde-format
+msgid "Open KDE Wallet Settings"
+msgstr "KDE Hamyon sozlamalarini oçiş"
+
+#: src/ui/Advanced.qml:153
+#, kde-format
+msgctxt "@option:check"
+msgid "Log in again immediately after logging off"
+msgstr "Tizimdan çiqqandan söng darhol qayta kiriş"
+
+#: src/ui/Advanced.qml:166
+#, kde-format
+msgctxt "@title"
+msgid "User UIDs"
+msgstr "Foydalanuvçi UID lari"
+
+#: src/ui/Advanced.qml:168
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Minimum user UID:"
+msgstr "Minimal foydalanuvçi UID:"
+
+#: src/ui/Advanced.qml:182
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum user UID:"
+msgstr "Maksimal foydalanuvçi UID:"
+
+#: src/ui/Advanced.qml:198
+#, kde-format
+msgctxt "@title"
+msgid "Commands"
+msgstr "Buyruqlar"
+
+#: src/ui/Advanced.qml:200
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Halt Command:"
+msgstr "Öçiriş buyruği:"
+
+#: src/ui/Advanced.qml:232
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Reboot Command:"
+msgstr "Qayta işga tuşiriş buyruği:"
+
+#: src/ui/DetailsDialog.qml:28
+#, kde-format
+msgctxt "@title:window, %1 is the theme name, %2 the version"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/ui/DetailsDialog.qml:62
+#, kde-format
+msgid "No preview available"
+msgstr "Oldindan köriş mavjud emas"
+
+#: src/ui/DetailsDialog.qml:68
+#, kde-format
+msgctxt ""
+"%1 is a description of the theme, %2 are the authors, %3 is the license"
+msgid "%1, by %2 (%3)"
+msgstr "%1, muallif: %2 (%3)"
+
+#: src/ui/main.qml:24
+#, kde-format
+msgctxt "@action:button"
+msgid "Behavior…"
+msgstr "Xulq-atvor…"
+
+#: src/ui/main.qml:29
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply Plasma Settings…"
+msgstr "Plasma sozlamalarini qöllaş…"
+
+#: src/ui/main.qml:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Install From File…"
+msgstr "Fayldan örnatiş…"
+
+#: src/ui/main.qml:39
+#, kde-format
+msgctxt "@action:button as in, \"get new SDDM themes\""
+msgid "Get New…"
+msgstr "Yangisini oliş…"
+
+#: src/ui/main.qml:88
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "View details"
+msgstr "Tafsilotlarni köriş"
+
+#: src/ui/main.qml:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Change background"
+msgstr "Orqa fonni özgartiriş"
+
+#: src/ui/main.qml:115
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove login screen theme"
+msgstr "Kiriş ekrani mavzusini olib taşlaş"
+
+#: src/ui/main.qml:117
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active login screen theme"
+msgstr "Faol kiriş ekrani mavzusini öçirib bölmaydi"
+
+#: src/ui/main.qml:119
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed login screen themes"
+msgstr "Tizim tomonidan örnatilgan kiriş ekrani mavzularini öçirib bölmaydi"
+
+#: src/ui/main.qml:146
+#, kde-format
+msgctxt "@title:window"
+msgid "Apply Plasma Settings"
+msgstr "Plasma sozlamalarini qöllaş"
+
+#: src/ui/main.qml:147
+#, kde-format
+msgid ""
+"This will make the SDDM login screen reflect your customizations to the "
+"following Plasma settings:"
+msgstr ""
+"Bu SDDM kiriş ekranida quyidagi Plasma sozlamalariga kiritilgan "
+"moslaştirişlaringiz aks etişini taʼminlaydi:"
+
+#: src/ui/main.qml:148
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><list><item>Color scheme</item><item>Cursor theme and size</"
+"item><item>Font and font rendering</item><item>NumLock preference</"
+"item><item>Plasma theme</item><item>Scaling DPI</item><item>Screen "
+"configuration (Wayland only)</item></list></para>"
+msgstr ""
+"<para><list><item>Rang sxemasi</item><item>Kursor mavzusi va ölçami</"
+"item><item>Şrift va şriftni körsatiş</item><item>NumLock sozlamasi</"
+"item><item>Plasma mavzusi</item><item>Masştab DPI</item><item>Ekran "
+"moslamalari (faqat Wayland)</item></list></para>"
+
+#: src/ui/main.qml:149
+#, kde-format
+msgid ""
+"Please note that theme files must be installed globally to be reflected on "
+"the SDDM login screen."
+msgstr ""
+"Şuni yodda tutingki, mavzu fayllari SDDM kiriş ekranida aks etişi uçun tizim "
+"miqyosida (global) örnatilgan bölişi kerak."
+
+#: src/ui/main.qml:153
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: src/ui/main.qml:158
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset to Default Settings"
+msgstr "Standart sozlamalarga qaytariş"
+
+#: src/ui/main.qml:170
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Background"
+msgstr "Orqa fonni özgartiriş"
+
+#: src/ui/main.qml:256
+#, kde-format
+msgid "No image selected"
+msgstr "Heç qanday rasm tanlanmagan"
+
+#: src/ui/main.qml:261
+#, kde-format
+msgctxt "@option:check"
+msgid "Show clock"
+msgstr "Soatni körsatiş"
+
+#: src/ui/main.qml:269
+#, kde-format
+msgctxt "@action:button"
+msgid "Load From File…"
+msgstr "Fayldan yuklaş…"
+
+#: src/ui/main.qml:274
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear Image"
+msgstr "Rasmni tozalaş"
