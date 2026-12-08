@@ -1,22 +1,22 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the sddm-kcm package.
 #
-# SPDX-FileCopyrightText: 2022, 2023, 2024 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Mincho Kondarev <mkondarev@yahoo.de>
 # SPDX-FileCopyrightText: 2026 Yasen Pramatarov <yasen@lindeas.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-09 12:11+0200\n"
-"Last-Translator: Yasen Pramatarov <yasen@lindeas.com>\n"
-"Language-Team: bg\n"
+"PO-Revision-Date: 2026-12-07 21:29+0100\n"
+"Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
+"Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
 msgid "Invalid theme package"
@@ -75,12 +75,10 @@ msgid "Behavior"
 msgstr "Поведение"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Автоматично влизане:"
+msgstr "Автоматично влизане"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -134,7 +132,7 @@ msgstr "Повторно влизане веднага след излизане
 #, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr ""
+msgstr "Потребителски  идентификационен номер"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -149,12 +147,10 @@ msgid "Maximum user UID:"
 msgstr "Максимален потребителски идентификационен номер:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Halt Command:"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
-msgstr "Команда за спиране:"
+msgstr "Команди"
 
 #: src/ui/Advanced.qml:200
 #, kde-format
