@@ -1,13 +1,13 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-# SPDX-FileCopyrightText: 2015, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026 Vincenzo Reale <smart2128vr@gmail.com>
+# SPDX-FileCopyrightText: 2015, 2017-2019, 2021-2024, 2026 Vincenzo Reale <smart2128vr@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_sddm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-07 10:45+0100\n"
+"PO-Revision-Date: 2026-12-05 10:36+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
 msgid "Invalid theme package"
@@ -74,12 +74,10 @@ msgid "Behavior"
 msgstr "Comportamento"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Accedi automaticamente:"
+msgstr "Accessi automatico"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -130,11 +128,10 @@ msgid "Log in again immediately after logging off"
 msgstr "Accedi nuovamente subito dopo aver chiuso la sessione"
 
 #: src/ui/Advanced.qml:166
-#, fuzzy, kde-format
-#| msgid "User"
+#, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr "Utente"
+msgstr "UID utente"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -149,8 +146,7 @@ msgid "Maximum user UID:"
 msgstr "UID utente massimo:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgid "Commands"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
 msgstr "Comandi"
