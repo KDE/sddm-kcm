@@ -112,16 +112,15 @@ msgid ""
 "can change the wallet to have a blank password. Note that this is insecure "
 "and should only be done in a trusted environment."
 msgstr ""
-"Automātiskā ierakstīšanās neatbalsta automātisku KDE maciņa atslēgšanu, "
-"tāpēc pēc ierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/"
-">Lai no tā izvairītos varat nomainīt maciņa paroli uz tukšu paroli, tomēr "
-"ņemiet vērā, ka šāda rīcība nav droša, tāpēc tā drīkst darīt tikai drošā "
-"vidē."
+"Automātiskā ierakstīšanās neatbalsta automātisku KDE maka atslēgšanu, tāpēc "
+"pēc ierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/>Lai no "
+"tā izvairītos, varat nomainīt maka paroli uz tukšu paroli, tomēr ņemiet "
+"vērā, ka šāda rīcība nav droša, tāpēc to drīkst darīt tikai drošā vidē."
 
 #: src/ui/Advanced.qml:144
 #, kde-format
 msgid "Open KDE Wallet Settings"
-msgstr "Atvērt KDE maciņa iestatījumus"
+msgstr "Atvērt KDE maka iestatījumus"
 
 #: src/ui/Advanced.qml:153
 #, kde-format
@@ -159,7 +158,7 @@ msgstr "Apturēšanas komanda:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Halt Command:"
-msgstr "Apturēšanas komanda:"
+msgstr "Izslēgšanas komanda:"
 
 #: src/ui/Advanced.qml:232
 #, kde-format
@@ -225,7 +224,7 @@ msgstr "Mainīt fonu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove login screen theme"
-msgstr "Dzēst ierakstīšanās ekrāna motīvu"
+msgstr "Noņemt ierakstīšanās ekrāna motīvu"
 
 #: src/ui/main.qml:117
 #, kde-format
@@ -265,7 +264,7 @@ msgid ""
 msgstr ""
 "<para><list><item>Krāsu shēma</item><item>Kursora motīvs un izmērs</"
 "item><item>Fonts un fonta atveidošana</item><item>„NumLock“ taustiņa "
-"iestatījums</item><item>„Plasma“ motīvs,</item><item>Mērogošanas DPI,</"
+"iestatījums</item><item>„Plasma“ motīvs</item><item>Mērogošanas DPI</"
 "item><item>Ekrāna konfigurācija (tikai „Wayland“)</item></list></para>"
 
 #: src/ui/main.qml:149
