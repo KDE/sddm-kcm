@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the sddm-kcm package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-08-16 22:12+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -74,12 +75,10 @@ msgid "Behavior"
 msgstr "Uzvedība"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Ierakstīties automātiski:"
+msgstr "Automātiskā ierakstīšanās"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -132,7 +131,7 @@ msgstr "Nekavējoties atkal ierakstīties pēc izrakstīšanās"
 #, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr ""
+msgstr "Lietotāju UID"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -147,12 +146,10 @@ msgid "Maximum user UID:"
 msgstr "Maksimālais lietotāja UID:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Halt Command:"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
-msgstr "Apturēšanas komanda:"
+msgstr "Komandas"
 
 #: src/ui/Advanced.qml:200
 #, kde-format
