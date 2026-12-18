@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -191,7 +191,7 @@ msgstr "Uzvedība…"
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply Plasma Settings…"
-msgstr "Pielietot „Plasma“ iestatījumus…"
+msgstr "Lietot „Plasma“ iestatījumus…"
 
 #: src/ui/main.qml:34
 #, kde-format
@@ -239,7 +239,7 @@ msgstr "Nevar dzēst sistēmas mērogā instalētus ierakstīšanās ekrāna mot
 #, kde-format
 msgctxt "@title:window"
 msgid "Apply Plasma Settings"
-msgstr "Pielietot „Plasma“ iestatījumus"
+msgstr "Lietot „Plasma“ iestatījumus"
 
 #: src/ui/main.qml:147
 #, kde-format
@@ -277,7 +277,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: src/ui/main.qml:158
 #, kde-format

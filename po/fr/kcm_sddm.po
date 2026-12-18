@@ -3,7 +3,7 @@
 # Maxence Le Doré <maxence.ledore@gmail.com>, 2014, 2015.
 # Vincent Pinon <vpinon@kde.org>, 2017.
 # Simon Depiets <sdepiets@gmail.com>, 2019.
-# SPDX-FileCopyrightText: 2021, 2022, 2023, 2024, 2025, 2026 Xavier Besnard <xavier.besnard@kde.org>
+# SPDX-FileCopyrightText: 2021-2026 Xavier Besnard <xavier.besnard@kde.org>
 # Xavier Besnard <xavier.besnard@kde.org>, 2023.
 #
 msgid ""
@@ -11,9 +11,9 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-02-12 21:30+0100\n"
+"PO-Revision-Date: 2026-12-16 20:36+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
-"Language-Team: \n"
+"Language-Team: fr\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Accelerator-Marker: &\n"
 "X-Environment: kde\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Text-Markup: kde4\n"
 
 #: sddmauthhelper.cpp:418 sddmauthhelper.cpp:438 sddmauthhelper.cpp:445
@@ -81,12 +81,10 @@ msgid "Behavior"
 msgstr "Comportement"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Se connecter automatiquement :"
+msgstr "Connexion automatique"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -138,11 +136,10 @@ msgid "Log in again immediately after logging off"
 msgstr "Se re-connecter immédiatement après la déconnexion"
 
 #: src/ui/Advanced.qml:166
-#, fuzzy, kde-format
-#| msgid "User"
+#, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr "Utilisateur"
+msgstr "UID utilisateur"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -157,8 +154,7 @@ msgid "Maximum user UID:"
 msgstr "UID utilisateur maximum :"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgid "Commands"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
 msgstr "Commandes"
