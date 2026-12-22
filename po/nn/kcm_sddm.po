@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-09-25 17:19+0200\n"
+"PO-Revision-Date: 2026-12-15 19:56+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
 "Language: nn\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 27.03.70\n"
 "X-Environment: kde\n"
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
@@ -77,12 +77,10 @@ msgid "Behavior"
 msgstr "Åtferd"
 
 #: src/ui/Advanced.qml:23
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Automatically log in:"
+#, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Logg automatisk inn:"
+msgstr "Automatisk innlogging"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
@@ -136,7 +134,7 @@ msgstr "Logg inn att rett etter utlogging"
 #, kde-format
 msgctxt "@title"
 msgid "User UIDs"
-msgstr ""
+msgstr "Brukar-ID-ar"
 
 #: src/ui/Advanced.qml:168
 #, kde-format
@@ -151,12 +149,10 @@ msgid "Maximum user UID:"
 msgstr "Høgast moglege brukar-UID:"
 
 #: src/ui/Advanced.qml:198
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Halt Command:"
+#, kde-format
 msgctxt "@title"
 msgid "Commands"
-msgstr "Stoppkommando:"
+msgstr "Kommandoar"
 
 #: src/ui/Advanced.qml:200
 #, kde-format
