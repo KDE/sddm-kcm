@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: sddm-kcm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 18:22+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -78,13 +78,13 @@ msgstr "Uzvedība"
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Login"
-msgstr "Automātiskā ierakstīšanās"
+msgstr "Automātiskā pierakstīšanās"
 
 #: src/ui/Advanced.qml:25
 #, kde-format
 msgctxt "option:check"
 msgid "Automatically log in:"
-msgstr "Ierakstīties automātiski:"
+msgstr "Pierakstīties automātiski:"
 
 #: src/ui/Advanced.qml:31
 #, kde-format
@@ -111,8 +111,8 @@ msgid ""
 "can change the wallet to have a blank password. Note that this is insecure "
 "and should only be done in a trusted environment."
 msgstr ""
-"Automātiskā ierakstīšanās neatbalsta automātisku KDE maka atslēgšanu, tāpēc "
-"pēc ierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/>Lai no "
+"Automātiskā pierakstīšanās neatbalsta automātisku KDE maka atslēgšanu, tāpēc "
+"pēc pierakstīšanās katru reizi saņemsiet lūgumu to atslēgt.<nl/><nl/>Lai no "
 "tā izvairītos, varat nomainīt maka paroli uz tukšu paroli, tomēr ņemiet "
 "vērā, ka šāda rīcība nav droša, tāpēc to drīkst darīt tikai drošā vidē."
 
@@ -125,7 +125,7 @@ msgstr "Atvērt KDE maka iestatījumus"
 #, kde-format
 msgctxt "@option:check"
 msgid "Log in again immediately after logging off"
-msgstr "Nekavējoties atkal ierakstīties pēc izrakstīšanās"
+msgstr "Nekavējoties atkal pierakstīties pēc izrakstīšanās"
 
 #: src/ui/Advanced.qml:166
 #, kde-format
@@ -221,19 +221,19 @@ msgstr "Mainīt fonu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove login screen theme"
-msgstr "Noņemt ierakstīšanās ekrāna motīvu"
+msgstr "Noņemt pierakstīšanās ekrāna motīvu"
 
 #: src/ui/main.qml:117
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete the active login screen theme"
-msgstr "Nevar dzēst šobrīd izmantotu ierakstīšanās ekrāna motīvu"
+msgstr "Nevar dzēst šobrīd izmantotu pierakstīšanās ekrāna motīvu"
 
 #: src/ui/main.qml:119
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Cannot delete system-installed login screen themes"
-msgstr "Nevar dzēst sistēmas mērogā instalētus ierakstīšanās ekrāna motīvus"
+msgstr "Nevar dzēst sistēmas mērogā instalētus pierakstīšanās ekrāna motīvus"
 
 #: src/ui/main.qml:146
 #, kde-format
@@ -247,7 +247,7 @@ msgid ""
 "This will make the SDDM login screen reflect your customizations to the "
 "following Plasma settings:"
 msgstr ""
-"Šis iestatījums liks SDDM ierakstīšanās ekrānam atspoguļot šos „Plasma“ "
+"Šis iestatījums liks SDDM pierakstīšanās ekrānam atspoguļot šos „Plasma“ "
 "pielāgošanas iestatījumus:"
 
 #: src/ui/main.qml:148
@@ -270,7 +270,7 @@ msgid ""
 "Please note that theme files must be installed globally to be reflected on "
 "the SDDM login screen."
 msgstr ""
-"Ievērojiet, ka, lai motīvi būtu atspoguļoti SDDM ierakstīšanās ekrānā, to "
+"Ievērojiet, ka, lai motīvi būtu atspoguļoti SDDM pierakstīšanās ekrānā, to "
 "datnes ir jāinstalē globāli."
 
 #: src/ui/main.qml:153
